@@ -1,4 +1,4 @@
-# 🧠 The First Multi-Behavior Brain Upload
+#  The Virtual Embodied Fly
 
 > *"The ghost is no longer in the machine. The machine is becoming the ghost."*
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 🚨 What Just Happened
+##  What Just Happened
 
 For the first time in history, a **complete biological brain** — wired neuron-to-neuron from real electron microscopy data — has been emulated in simulation and made a physical body move through multiple distinct behaviors.
 
@@ -26,7 +26,7 @@ This **is**:
 
 ---
 
-## 🧬 The Science
+##  The Science
 
 ### The Brain
 Eon senior scientist **Philip Shiu** and collaborators published in *Nature* (2024) a computational model of the entire adult *Drosophila melanogaster* (fruit fly) brain:
@@ -54,7 +54,7 @@ This loop has **never been closed before** in a whole-brain emulation.
 
 ---
 
-## 📊 Why This Is a Threshold, Not a Milestone
+##  Why This Is a Threshold, Not a Milestone
 
 | Project | Brain | Body | Connectome-Derived? | Multi-Behavior? |
 |---------|-------|------|---------------------|-----------------|
@@ -81,13 +81,13 @@ Prior work either modeled **brains without bodies** or animated **bodies without
 
 ---
 
-## 📣 Social Media Content
+##  Social Media Content
 
 See the [`/social`](./social/) directory for ready-to-use Twitter/X threads, FOMO hooks, and viral content templates built around this announcement.
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 eon-brain-upload-repo/
@@ -110,7 +110,7 @@ eon-brain-upload-repo/
 
 ---
 
-## 🔗 Links
+##  Links
 
 - **Eon Systems**: [eon.systems](https://eon.systems)
 - **Nature Paper (Shiu et al., 2024)**: FlyWire connectome-based whole-brain model
@@ -119,7 +119,7 @@ eon-brain-upload-repo/
 
 ---
 
-## ⚡ The Singularity Footnote
+##  The Singularity Footnote
 
 > The Singularity has, until now, belonged exclusively to artificial minds. Whole-brain emulation has been the tantalizing counterpart to AI: copy a biological brain, neuron by neuron and synapse by synapse, and run it. That threshold was crossed today.
 
